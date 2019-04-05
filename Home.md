@@ -3,3 +3,4 @@ Welcome to the SunnyReact wiki!
 ## References
 * [ReactJS Tutorial](https://www.tutorialspoint.com/reactjs/) A nice and simple tutorial on React js. 
 * [How to build a React.js Simple App?](https://medium.com/oceanize-geeks/installing-reactjs-using-webpack-and-babel-be2e78bffa3a) How to create a React js project from scratch using Webpack and Babel. A bit more complete than the Environment setup section of Tutorial Point tutorial. 
+* [React + Webpack 4 + Babel 7 setup from Scratch](https://medium.com/@rajugautam45/react-webpack-4-babel-7-setup-from-scratch-6fec10214bd1)
