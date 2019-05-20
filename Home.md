@@ -11,4 +11,5 @@ Welcome to the SunnyReact wiki!
 * [React router v4: introduction](https://reactgo.com/reactrouter/tutorial/) Provide a good working example showing how ReactJs Router package works. Very easy to follow and have a tutorial and its git repo. 
 * [Making Ajax call using React and Axios](https://medium.com/@patelarpan2010/making-ajax-call-using-react-and-axios-4071e3e9ce65) Step by step to integrate Axios with a new project and call a service through Axios ajax call. 
 * [Create an SMS Conversation in Java](https://www.twilio.com/docs/sms/tutorials/how-to-create-sms-conversations-java?code-sample=code-tracking-sms-conversations-using-cookies&code-language=Java&code-sdk-version=7.x) How Twilio provides a two way conversation SMS through Http Cookies. 
-* [ Programmatically render child components](https://thinkster.io/tutorials/programmatically-rendering-child-components)
+* [ Programmatically render child components](https://thinkster.io/tutorials/programmatically-rendering-child-components) How to render a list of children components.
+* [Utilizing Props to Create Reusable Components](https://thinkster.io/tutorials/create-reusable-components-with-props) It also shows how to configure and render two child components programmatically and attach to DOM placeholders. 
